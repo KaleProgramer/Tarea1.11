@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <meta name="author" content="Alejandro Morcillo González">
+    <meta name="description" content="Quienes somos">
+</head>
+<body style="margin-left: 100px; margin-right: 100px;">
+    
+    <header>
+        <div style="background-color: lightblue;">
+            <a class="marca" href="index.html">
+                <img src="imagenes/logo.svg" alt="" width="42" height="42">
+                <span>Protecto<small> Clima Change</small></span>
+            </a>
+                <ul>
+                    <li><a href="index.html" aria-current="page">Inicio</a></li>
+                    <li><a href="soy.html">Quienes somos</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+        </div>
+    </header>
+
+    <div id="contenido">
+        <form action="#" method="post" >
+            <h3>Contactanos:</h3>
+            <table>
+                <tr><td><label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre"></td>
+                    <td><label for="apellidos">Apellidos:</label>
+                    <input type="text" id="apellidos" name="apellidos" required placeholder="Tus apellidos"></td>
+                </tr>
+                <tr>
+                    <td><label for="tlf">Telefono:</label>
+                    <input type="tel" id="tlf" name="tlf" required placeholder="Tu telefono"></td>
+                    <td><label for="email">Correo:</label>
+                    <input type="email" id="email" name="email" required placeholder="Tu email"></td>
+                </tr>
+                <tr>
+                    <td><label>Genero:</label>
+                    <input type="radio"  name="sex" value="Masculino">Masculino
+                    <input type="radio"  name="sex"  value="Femenino">Femenino</td>
+                </tr>
+                <tr>
+                    <td><label >Qué dia te viene bien?</label>
+                    <input type="date" name="hora"></td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="imagen">Selecciona si nos quieres enviar algo:</label></td>
+                        <td><input type="file" name="imagen" id="imagen"></td>
+                    
+                </tr>
+                <tr>
+                    <td><label for="consulta">¿Cual es tu duda?:</label> <br>
+                    <textarea name="consulta" id="consulta" placeholder="Cuentanos tu duda"></textarea>
+                    </td>
+                </tr>               
+            </table>
+            <input type="reset" value="Borrar datos"><br><br>
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+
+
+    <footer style="background-color: lightblue;">
+        <div id="pie">
+            <p style="max-width: 340px; margin: 0;">
+                <strong>Clima Change</strong><br>
+                Empresa de IA  de predición de calamidades.<br>
+                Calle de la Paz, 12 · <a href="tel:+34960000000">960 00 00 00</a><br>
+                Correo; <a href="mailto:clima@gmail.com">clima@gmail.com</a><br>
+            </p>
+            <p style="margin: 0;">
+                <a href="index.html">Inicio</a> ·
+                <a href="soy.html">Quienes somos</a> ·
+                <a href="servicios.html">Servicios</a> ·
+                <a href="contacto.html">Contacto</a>
+            </p>
+            <p>© 2026 Clima Change</p>
+        </div>
+    </footer>
+</body>
+</html>
